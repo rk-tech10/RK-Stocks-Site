@@ -1,0 +1,6 @@
+{
+  "note": "Must match your cron-job.org jobs. Times are India time (IST). Prices run Monday to Friday; details run on the weekday number below (5 = Friday).",
+  "prices": ["10:00", "15:15"],
+  "details": {"day": 5, "time": "16:00"},
+  "grace_minutes": 25
+}
